@@ -1,0 +1,48 @@
+{
+  "data_mode": "real_dataset",
+  "data_source": "BODMAS NPZ",
+  "source_rows": 134435,
+  "loaded_rows": 10000,
+  "data_sampled": true,
+  "random_state": 42,
+  "feature_count": 2313,
+  "split_sizes": {
+    "train": 6400,
+    "validation": 1600,
+    "test": 2000
+  },
+  "class_counts": {
+    "benign": 5738,
+    "malicious": 4262
+  },
+  "selection": {
+    "metric": "validation F1",
+    "model": "Random Forest"
+  },
+  "test_metrics": {
+    "Accuracy": 0.979,
+    "Precision": 0.9809976247030879,
+    "Recall": 0.9694835680751174,
+    "F1": 0.9752066115702479,
+    "ROC-AUC": 0.9978938672686527
+  },
+  "confusion_matrix": {
+    "label_order": [
+      "benign",
+      "malicious"
+    ],
+    "values": [
+      [
+        1132,
+        16
+      ],
+      [
+        26,
+        826
+      ]
+    ]
+  },
+  "false_positives": 16,
+  "false_negatives": 26,
+  "synthetic_data_warning": null
+}
